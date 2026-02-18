@@ -50,6 +50,8 @@ int main() {
         
         send(client_fd, response.c_str(), response.length(), 0);
         close(client_fd);
+        // Auto trigger test
+
     }
     
     return 0;
